@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-strength-analyzer"
+version = "0.1.0"
+description = "A modular Python tool for analyzing password strength using entropy, pattern, and dictionary-based heuristics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Your Name" }
+]
+keywords = ["security", "password", "entropy", "cli", "cybersecurity"]
+dependencies = [
+    "colorama>=0.4.6",
+]
+
+[project.scripts]
+password-analyzer = "password_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
